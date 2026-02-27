@@ -1,0 +1,285 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #b4c798 0%, #3a5426 50%, #a4a34d 100%); /* Earthy green tones */
+  color: #f7e1b5; /* Warm, soft text color */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main Content */
+main {
+  flex: 1;
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.8); /* Lightened background for readability */
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Navigation Bar */
+nav {
+  background: linear-gradient(135deg, #4e6b34 0%, #355e3b 50%, #4e6b34 100%); /* Dark earthy green */
+  padding: 1.5rem 2rem;
+  box-shadow: 0 8px 40px rgba(184, 134, 11, 0.3);
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid #d1b24d; /* Goldish accent for the Hobbit-like theme */
+}
+
+/* Navigation Links */
+nav a {
+  color: #f7e1b5; /* Light golden text */
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  transition: all 0.4s ease;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-family: 'Georgia', serif;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Navigation Hover Effects */
+nav a:hover {
+  background-color: rgba(184, 134, 11, 0.2); /* Gold hover effect */
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(184, 134, 11, 0.5);
+  color: #fff;
+  text-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
+}
+
+/* Page Heading */
+h1 {
+  color: #d1b24d; /* Soft gold for Hobbit-like warmth */
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  letter-spacing: 2px;
+  animation: slideDown 0.8s ease-out;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.5), 0 0 20px rgba(212, 175, 55, 0.3);
+  text-transform: uppercase;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Paragraph Styling */
+main > div > p {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #d1b24d; /* Goldish text for a natural, earthy look */
+  margin-bottom: 2rem;
+  animation: fadeIn 1s ease-out 0.2s both;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.5px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Courses List */
+ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+li {
+  background: linear-gradient(135deg, #5a6e43 0%, #475b3f 100%); /* Earthy tones */
+  padding: 1.5rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(184, 134, 11, 0.3);
+  transition: all 0.4s ease;
+  animation: slideUp 0.6s ease-out both;
+  border: 1px solid #3a3a3a;
+  position: relative;
+  border-radius: 8px; /* Rounded corners for a soft, Hobbit-like feel */
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+li:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 60px rgba(184, 134, 11, 0.4), inset 0 1px 0 rgba(184, 134, 11, 0.5);
+  background: linear-gradient(135deg, #6b7d4a 0%, #7a8f5b 100%);
+  border-color: #d1b24d;
+}
+
+/* Course Links */
+li a {
+  color: #d1b24d;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  letter-spacing: 0.5px;
+}
+
+li a:hover {
+  color: #ffd700;
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
+}
+
+/* Footer */
+footer {
+  background: #2a2e22; /* Darker earthy background */
+  color: #d1b24d;
+  padding: 2rem;
+  text-align: center;
+  font-weight: 600;
+  margin-top: auto;
+  letter-spacing: 1.5px;
+  border-top: 2px solid #b8860b;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* 404 Not Found Page */
+.not-found-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #3b3b3b 0%, #5f5f5f 50%, #3b3b3b 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.not-found-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, rgba(184, 134, 11, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.not-found-content {
+  text-align: center;
+  color: #d1b24d;
+  padding: 2rem;
+  max-width: 600px;
+  animation: slideIn 0.8s ease-out;
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 404 Error Code */
+.error-code {
+  font-size: 8rem;
+  font-weight: 900;
+  margin: 0;
+  letter-spacing: 3px;
+  text-shadow: 0 10px 40px rgba(0, 0, 0, 0.9), 0 0 30px rgba(184, 134, 11, 0.8);
+  animation: bounce 2s ease-in-out infinite;
+  color: #d1b24d; /* Hobbit-style yellowish color */
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.not-found-content h1 {
+  font-size: 2.5rem;
+  margin: 1rem 0;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #d1b24d;
+  text-transform: uppercase;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.9);
+}
+
+.not-found-content p {
+  font-size: 1.2rem;
+  margin: 1.5rem 0;
+  color: #b8a080;
+  line-height: 1.6;
+}
+
+/* Back Button */
+.back-button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, #b8860b 0%, #d4af37 50%, #b8860b 100%);
+  color: #1a1a1a;
+  text-decoration: none;
+  border-radius: 0;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 40px rgba(184, 134, 11, 0.5);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.back-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 60px rgba(184, 134, 11, 0.8);
+  background: linear-gradient(135deg, #d4af37 0%, #ffd700 50%, #d4af37 100%);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
